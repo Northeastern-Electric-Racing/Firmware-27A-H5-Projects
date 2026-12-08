@@ -1,5 +1,5 @@
 [workspace]
-members = ["msb-fw-2", "shepherd-3", "cerberus-3", "atlas", "template-h5"]
+members = ["msb-fw-2", "shepherd-3", "cerberus-3", "atlas"]
 resolver = "3"
 
 [workspace.dependencies]
