@@ -1,0 +1,49 @@
+[package]
+edition = "2024"
+name = "shepherd-3"
+version = "0.1.0"
+
+[package.metadata.can-flash]
+ecu = "bms"
+
+[features]
+hil = []
+four-segments = []
+# Crashes (panics and HardFaults) hang instead of resetting, so a debugger can be attached to the
+# crashed board with `probe-rs attach`. Bench debugging only, never on the car.
+halt-on-crash = []
+
+[dependencies]
+boot-control.workspace = true
+cortex-m.workspace = true
+cortex-m-rt.workspace = true
+defmt.workspace = true
+defmt-rtt.workspace = true
+embassy-embedded-hal.workspace = true
+embassy-executor.workspace = true
+embassy-stm32 = { workspace = true }
+embassy-sync.workspace = true
+embassy-time.workspace = true
+embassy-futures.workspace = true
+embedded-hal-async.workspace = true
+embedded-hal-bus.workspace = true
+heapless.workspace = true
+assign-resources.workspace = true
+cangen.workspace = true
+can-handler = { workspace = true, features = ["defmt-monitor"] }
+static_cell.workspace = true
+
+function_name = { version = "0.3.0" }
+variant_count = { version = "1.2.1" }
+strum.workspace = true
+atomic_enum = { version = "0.3.0" }
+# u_TODO - probably maybe move this to the workspace Cargo.toml eventually if this is gonna be something we use
+uom = { version = "0.38.0", default-features = false, features = ["si", "f32"] }
+
+adbms6830b = { git = "https://github.com/bjackson312006/firmware-rs.git", branch = "adbms6830b.pwm-helper", features = ["defmt"] }
+adbms2950 = { git = "https://github.com/Northeastern-Electric-Racing/firmware-rs.git", rev = "810be7e0b5a0c0162be26917e0dbce41af545b79", features = ["defmt"] }
+defmt-monitor = { git = "https://github.com/bjackson312006/defmt-monitor.git", branch = "main" }
+libm = { version = "0.2.16" }
+
+[lints]
+workspace = true

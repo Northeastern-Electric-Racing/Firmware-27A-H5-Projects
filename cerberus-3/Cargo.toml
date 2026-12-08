@@ -1,0 +1,45 @@
+[package]
+edition = "2024"
+name = "cerberus-3"
+version = "0.1.0"
+
+[package.metadata.can-flash]
+ecu = "vcu"
+
+[features]
+disable_reverse = []
+tsms_overide = []
+
+[dependencies]
+boot-control.workspace = true
+cortex-m.workspace = true
+cortex-m-rt.workspace = true
+defmt.workspace = true
+defmt-rtt.workspace = true
+embassy-embedded-hal.workspace = true
+embassy-executor.workspace = true
+embassy-stm32 = { workspace = true }
+embassy-sync.workspace = true
+embassy-time.workspace = true
+embassy-futures.workspace = true
+heapless.workspace = true
+panic-probe.workspace = true
+strum.workspace = true
+
+cangen.workspace = true
+can-handler.workspace = true
+nereth.workspace = true
+
+lsm6dsv16x-ner.workspace = true
+
+num-traits = { version = "0.2", default-features = false, features = ["libm"] }
+variant_count.workspace = true
+embedded-sht3x = { version = "0.2.0", features = ["async"] }
+uom.workspace = true
+
+[lints.rust]
+dead_code = "allow"
+
+[lints.clippy]
+enum_variant_names = "allow"
+upper_case_acronyms = "allow"

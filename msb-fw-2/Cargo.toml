@@ -1,0 +1,31 @@
+[package]
+edition = "2024"
+name = "msb-fw-2"
+version = "0.1.0"
+
+[dependencies]
+boot-control.workspace = true
+can-handler.workspace = true
+cangen.workspace = true
+cortex-m.workspace = true
+cortex-m-rt.workspace = true
+defmt.workspace = true
+defmt-rtt.workspace = true
+embassy-embedded-hal.workspace = true
+embassy-executor.workspace = true
+embassy-stm32 = { workspace = true }
+embassy-sync.workspace = true
+embassy-time.workspace = true
+embassy-futures.workspace = true
+embedded-hal-bus.workspace = true
+heapless.workspace = true
+panic-probe.workspace = true
+static_cell.workspace = true
+libm = "0.2"
+vqf-rs = { version = "0.3", default-features = false, features = ["f32", "libm"] }
+hdc2021-ner = { git = "https://github.com/Northeastern-Electric-Racing/firmware-rs.git", branch = "hdc2021-ner" }
+lis2mdl-ner = { git = "https://github.com/Northeastern-Electric-Racing/firmware-rs.git", branch = "lis2mdl-ner" }
+lsm6dsv16x-ner.workspace = true
+
+[lints]
+workspace = true
