@@ -44,7 +44,7 @@ async fn main(spawner: Spawner) -> ! {
         config.rcc.pll1 = Some(Pll {
             source: PllSource::Hse,
             prediv: PllPreDiv::Div2,
-            mul: PllMul::Mul28,
+            mul: PllMul::Mul32,
             divp: Some(PllDiv::Div2),
             divq: Some(PllDiv::Div2),
             divr: None,
