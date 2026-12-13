@@ -216,7 +216,7 @@ dependencies = [
 [[package]]
 name = "boot-control"
 version = "0.1.0"
-source = "git+https://github.com/Northeastern-Electric-Racing/firmware-rs.git?branch=develop#c882ecc38957a170265f969f21e24f42c6c45b8e"
+source = "git+https://github.com/Northeastern-Electric-Racing/firmware-rs.git?branch=develop#dfebe8068dcc8f21bc22a8ef6ea1bcf56b8e5002"
 dependencies = [
  "can-bootloader-config",
  "cortex-m",
@@ -240,7 +240,7 @@ checksum = "776dfebd015e2d8732c684a2c71003674ccb49457b539b9e82151ba38e96dd7c"
 [[package]]
 name = "can-bootloader-config"
 version = "0.1.0"
-source = "git+https://github.com/Northeastern-Electric-Racing/firmware-rs.git?branch=develop#c882ecc38957a170265f969f21e24f42c6c45b8e"
+source = "git+https://github.com/Northeastern-Electric-Racing/firmware-rs.git?branch=develop#dfebe8068dcc8f21bc22a8ef6ea1bcf56b8e5002"
 dependencies = [
  "serde_json",
 ]
@@ -248,7 +248,7 @@ dependencies = [
 [[package]]
 name = "can-bootloader-core"
 version = "0.1.0"
-source = "git+https://github.com/Northeastern-Electric-Racing/firmware-rs.git?branch=develop#c882ecc38957a170265f969f21e24f42c6c45b8e"
+source = "git+https://github.com/Northeastern-Electric-Racing/firmware-rs.git?branch=develop#dfebe8068dcc8f21bc22a8ef6ea1bcf56b8e5002"
 dependencies = [
  "crc",
  "defmt 1.1.1",
@@ -261,7 +261,7 @@ dependencies = [
 [[package]]
 name = "can-handler"
 version = "0.1.0"
-source = "git+https://github.com/Northeastern-Electric-Racing/firmware-rs.git?branch=develop#c882ecc38957a170265f969f21e24f42c6c45b8e"
+source = "git+https://github.com/Northeastern-Electric-Racing/firmware-rs.git?branch=develop#dfebe8068dcc8f21bc22a8ef6ea1bcf56b8e5002"
 dependencies = [
  "defmt 1.1.1",
  "defmt-monitor",
@@ -277,7 +277,7 @@ dependencies = [
 [[package]]
 name = "cangen"
 version = "0.1.0"
-source = "git+https://github.com/Northeastern-Electric-Racing/firmware-rs.git?branch=develop#c882ecc38957a170265f969f21e24f42c6c45b8e"
+source = "git+https://github.com/Northeastern-Electric-Racing/firmware-rs.git?branch=develop#dfebe8068dcc8f21bc22a8ef6ea1bcf56b8e5002"
 dependencies = [
  "bitfield-struct 0.13.0",
  "cangen-macro",
@@ -288,7 +288,7 @@ dependencies = [
 [[package]]
 name = "cangen-macro"
 version = "0.1.0"
-source = "git+https://github.com/Northeastern-Electric-Racing/firmware-rs.git?branch=develop#c882ecc38957a170265f969f21e24f42c6c45b8e"
+source = "git+https://github.com/Northeastern-Electric-Racing/firmware-rs.git?branch=develop#dfebe8068dcc8f21bc22a8ef6ea1bcf56b8e5002"
 dependencies = [
  "definition-rs",
  "heck",
@@ -446,7 +446,7 @@ dependencies = [
 [[package]]
 name = "definition-rs"
 version = "0.1.0"
-source = "git+https://github.com/Northeastern-Electric-Racing/firmware-rs.git?branch=develop#c882ecc38957a170265f969f21e24f42c6c45b8e"
+source = "git+https://github.com/Northeastern-Electric-Racing/firmware-rs.git?branch=develop#dfebe8068dcc8f21bc22a8ef6ea1bcf56b8e5002"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -1269,7 +1269,7 @@ dependencies = [
 [[package]]
 name = "lsm6dsv16x-ner"
 version = "0.1.0"
-source = "git+https://github.com/Northeastern-Electric-Racing/firmware-rs.git?branch=develop#c882ecc38957a170265f969f21e24f42c6c45b8e"
+source = "git+https://github.com/Northeastern-Electric-Racing/firmware-rs.git?branch=develop#dfebe8068dcc8f21bc22a8ef6ea1bcf56b8e5002"
 dependencies = [
  "defmt 1.1.1",
  "embassy-time",
@@ -1449,7 +1449,7 @@ checksum = "8d5439c4ad607c3c23abf66de8c8bf57ba8adcd1f129e699851a6e43935d339d"
 [[package]]
 name = "nereth"
 version = "0.1.0"
-source = "git+https://github.com/Northeastern-Electric-Racing/firmware-rs.git?branch=develop#c882ecc38957a170265f969f21e24f42c6c45b8e"
+source = "git+https://github.com/Northeastern-Electric-Racing/firmware-rs.git?branch=develop#dfebe8068dcc8f21bc22a8ef6ea1bcf56b8e5002"
 dependencies = [
  "defmt 1.1.1",
  "embassy-executor",
@@ -2069,24 +2069,6 @@ dependencies = [
  "once_cell",
  "rustix",
  "windows-sys",
-]
-
-[[package]]
-name = "template-h5"
-version = "0.1.0"
-dependencies = [
- "cortex-m",
- "cortex-m-rt",
- "defmt 1.1.1",
- "defmt-rtt",
- "embassy-embedded-hal",
- "embassy-executor",
- "embassy-futures",
- "embassy-stm32",
- "embassy-sync",
- "embassy-time",
- "heapless 0.9.3",
- "panic-probe",
 ]
 
 [[package]]
