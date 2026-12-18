@@ -67,12 +67,7 @@ async fn main(_spawner: Spawner) -> ! {
         response: ecu::RESPONSE_ID,
     };
 
-    // Take the pins selected by BOOTLOADER_ECU.
-    #[cfg(ecu = "bms")]
-    let mut can = CanHandler::new(p.FDCAN2, p.PD9, p.PB13, ids);
-    #[cfg(ecu = "lightning")]
-    let mut can = CanHandler::new(p.FDCAN2, p.PB12, p.PB13, ids);
-    #[cfg(any(ecu = "vcu", ecu = "msb_front", ecu = "msb_back"))]
+    // Every ECU uses FDCAN2 with RX on PB5 and TX on PB6.
     let mut can = CanHandler::new(p.FDCAN2, p.PB5, p.PB6, ids);
 
     match can_bootloader_core::run(&mut can, ids, &mut updater, &boot.state).await {
