@@ -38,8 +38,8 @@ assign_resources! {
     /// Resources for CAN.
     can: CanResources {
         can: FDCAN2,
-        can_tx: PB13,
-        can_rx: PD9,
+        can_tx: PB6,
+        can_rx: PB5,
     }
     /// Resources for segment IsoSPI Line A.
     segment_isospi_linea: SegmentIsoSpiLineAResources {
@@ -106,8 +106,8 @@ assign_resources! {
     /// Resources for CAN.
     can: CanResources {
         can: FDCAN2,
-        can_tx: PB13,
-        can_rx: PD9,
+        can_tx: PB6,
+        can_rx: PB5,
     }
     /// HIL battery emulator connection.
     segment_isospi_linea: SegmentIsoSpiLineAResources {
