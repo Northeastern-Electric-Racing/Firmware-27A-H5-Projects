@@ -4,7 +4,7 @@ fn main() {
     let manifest = PathBuf::from(env::var_os("CARGO_MANIFEST_DIR").unwrap());
     println!("cargo:rerun-if-env-changed=BOOTLOADER_ECU");
     println!(
-        "cargo:rustc-check-cfg=cfg(ecu, values(\"bms\", \"vcu\", \"lightning\", \"msb_front\", \"msb_back\"))"
+        "cargo:rustc-check-cfg=cfg(ecu, values(\"bms\", \"vcu\", \"msb_front\", \"msb_back\"))"
     );
     let name = match env::var("BOOTLOADER_ECU") {
         Ok(name) => name.to_ascii_lowercase(),
@@ -14,9 +14,9 @@ fn main() {
     assert!(
         matches!(
             name.as_str(),
-            "bms" | "vcu" | "lightning" | "msb_front" | "msb_back"
+            "bms" | "vcu" | "msb_front" | "msb_back"
         ),
-        "Unknown ECU {name}; select bms, vcu, lightning, msb_front, or msb_back"
+        "Unknown ECU {name}; select bms, vcu, msb_front, or msb_back"
     );
     println!("cargo:rustc-cfg=ecu=\"{name}\"");
     can_bootloader_config::generate(&name).unwrap_or_else(|error| panic!("{error}"));
