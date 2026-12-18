@@ -12,10 +12,7 @@ fn main() {
         Err(error) => panic!("Invalid BOOTLOADER_ECU: {error}"),
     };
     assert!(
-        matches!(
-            name.as_str(),
-            "bms" | "vcu" | "msb_front" | "msb_back"
-        ),
+        matches!(name.as_str(), "bms" | "vcu" | "msb_front" | "msb_back"),
         "Unknown ECU {name}; select bms, vcu, msb_front, or msb_back"
     );
     println!("cargo:rustc-cfg=ecu=\"{name}\"");
