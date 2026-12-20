@@ -2,12 +2,12 @@
 
 CAN bootloader with per-ECU configuration, firmware verification, and software
 swap/rollback. All ECU builds use one bootloader implementation and memory layout.
-CAN IDs and frame formats come from Odyssey-Definitions’ `can-bootloader/ecus.json`
-at build time.
+CAN IDs and frame formats come from Odyssey-Definitions `can-bootloader/ecus.json`
+at build time, via firmware-rs `can-bootloader-config`.
 
 ## Build and flash
 
-1. From inside the `atlas/` project folder, select an ECU supported by `build.rs`.
+1. From inside the `atlas/` project folder, select an `stm32h563zi` ECU from Odyssey-Definitions [`ecus.json`](https://github.com/Northeastern-Electric-Racing/Odyssey-Definitions/blob/main/can-bootloader/ecus.json).
 
 2. Build the bootloader:
 
@@ -68,6 +68,5 @@ Flash applications over CAN with the
 
 ## Adding an ECU
 
-Add the ECU to Odyssey-Definitions’ `ecus.json` and boot-entry definitions in `ajax.json`, then update the
-config dependency. Add its name to `atlas/build.rs` and configure its CAN controller
-and RX/TX pins in `atlas/src/main.rs` and `atlas/src/can.rs`.
+Add the ECU to Odyssey-Definitions [`ecus.json`](https://github.com/Northeastern-Electric-Racing/Odyssey-Definitions/blob/main/can-bootloader/ecus.json) with `"mcu": "stm32h563zi"` and its boot-entry definition in [`ajax.json`](https://github.com/Northeastern-Electric-Racing/Odyssey-Definitions/blob/main/can-messages/ajax.json), then update the
+config dependency.
