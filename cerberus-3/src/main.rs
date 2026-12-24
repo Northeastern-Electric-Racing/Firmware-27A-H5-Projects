@@ -56,10 +56,10 @@ async fn main(spawner: Spawner) -> ! {
         config.rcc.pll1 = Some(Pll {
             source: PllSource::Hse,
             prediv: PllPreDiv::Div2,
-            mul: PllMul::Mul28,
+            mul: PllMul::Mul32,
             divp: Some(PllDiv::Div2),
             divq: Some(PllDiv::Div2),
-            divr: None,
+            divr: Some(PllDiv::Div2),
         });
         config.rcc.sys = Sysclk::Pll1P;
         config.rcc.ahb_pre = AHBPrescaler::Div1;
@@ -73,7 +73,7 @@ async fn main(spawner: Spawner) -> ! {
             mul: PllMul::Mul64,
             divp: Some(PllDiv::Div5),
             divq: Some(PllDiv::Div5),
-            divr: None,
+            divr: Some(PllDiv::Div5),
         });
 
         config.rcc.mux.lpuart1sel = Lpusartsel::Pclk3;

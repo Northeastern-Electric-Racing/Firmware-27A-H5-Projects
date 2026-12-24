@@ -16,11 +16,11 @@ pub fn rcc_config() -> embassy_stm32::Config {
     // 25 MHz crystal on PH0/PH1.
     config.rcc.hse = Some(Hse { freq: Hertz(25_000_000), mode: HseMode::Oscillator });
 
-    // PLL1: 25 / 2 = 12.5 MHz ref, x28 = 350 MHz VCO, /2 = 175 MHz.
+    // PLL1: 25 / 2 = 12.5 MHz ref, x32 = 400 MHz VCO, /2 = 200 MHz.
     config.rcc.pll1 = Some(Pll {
         source: PllSource::Hse,
         prediv: PllPreDiv::Div2,
-        mul: PllMul::Mul28,
+        mul: PllMul::Mul32,
         divp: Some(PllDiv::Div2),
         divq: Some(PllDiv::Div2),
         divr: Some(PllDiv::Div2),
